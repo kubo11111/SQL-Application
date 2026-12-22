@@ -1,0 +1,4 @@
+PySide6-Essentials~=6.12
+PyMySQL~=1.2
+cryptography>=43
+keyring~=25.0
